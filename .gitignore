@@ -1,0 +1,15 @@
+.DS_Store
+*.log
+
+# 相依套件
+/node_modules/
+
+# Playwright 暫存
+/.playwright-mcp/
+
+# 每個 session 的 ULearn cookie（含登入工作階段，切勿提交）
+cm_ulearn_*.txt
+
+# 本機設定與金鑰（切勿提交）
+config.local.php
+.env

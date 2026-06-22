@@ -1,0 +1,24 @@
+{
+  "name": "coursemate-ai",
+  "version": "1.0.0",
+  "description": "> 給學生使用的 AI 學習平台原型。學生登入學校教學平台帳號後，系統自動同步本學期課程；學生選擇一門課，AI 會根據該課教師上傳的講義與教材，幫忙整理重點、白話教學、問答、出題與分析弱點。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edenfunf/coursemate-ai.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/edenfunf/coursemate-ai/issues"
+  },
+  "homepage": "https://github.com/edenfunf/coursemate-ai#readme",
+  "devDependencies": {
+    "playwright": "^1.60.0"
+  }
+}
