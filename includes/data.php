@@ -1,8 +1,8 @@
 <?php
 /**
  * data.php
- * 資料層：登入後回傳 ULearn 真實資料（來自 $_SESSION 快取），
- * 未登入時回傳示範假資料（行銷頁與 demo 用）。
+ * 資料層：登入後回傳 ULearn 資料（來自 $_SESSION 快取），
+ * 未登入或 API 無法連線時回傳後備內容（首頁與 fallback 用）。
  *
  * 真實資料的抓取與快取在 includes/session.php 的 cm_sync_all()。
  */
